@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-21T20:51:48.320705Z",
+  "last_updated": "2026-12-22T05:45:18.760832Z",
   "overview": {
     "total_videos": 26,
     "total_views": 1718,
@@ -24,15 +24,6 @@
     }
   },
   "growth_trends": [
-    {
-      "date": "2026-12-08",
-      "views": 1718,
-      "likes": 35,
-      "comments": 3,
-      "shares": 0,
-      "engagement_rate": 2.21,
-      "cumulative_views": 1718
-    },
     {
       "date": "2026-12-09",
       "views": 1718,
@@ -143,6 +134,15 @@
     },
     {
       "date": "2026-12-21",
+      "views": 1718,
+      "likes": 35,
+      "comments": 3,
+      "shares": 0,
+      "engagement_rate": 2.21,
+      "cumulative_views": 1718
+    },
+    {
+      "date": "2026-12-22",
       "views": 1718,
       "likes": 35,
       "comments": 3,
